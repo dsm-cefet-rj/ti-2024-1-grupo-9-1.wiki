@@ -8,3 +8,5 @@ No cenário otimista, o negócio se mostrou favorável a um investimento. Levand
 No entanto, no cenário provável a Taxa Interna de Retorno diminui para 13% e obtem uma receita positiva no 10º mês. O VPL agora é negativo, mas ainda pode ser um projeto viável se houver um ajuste de custos. Além disso, o payback aumenta para 15 meses. 
 
 Já no cenário pessimista, o projeto não é viável quando considerado o VPL negativo e uma Taxa Interna de Retorno de 3%, menor que a Taxa Mínima de Atratividade. O payback é de 18 meses. Além disso, a empresa apresenta receita financeira positiva apenas no 11º mês.
+
+### Para o cálculo da perda de clientes em um mês, foi utilizada um churn rate de 5%, média apontada pela pesquisa feita pela Brazil SaaS Landscape, que entrevistou representantes de diversas startups e segundo o estudo, a média de churn dessas empresas variou entre 4% e 5% por mês.
