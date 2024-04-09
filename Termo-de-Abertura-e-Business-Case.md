@@ -4,4 +4,3 @@ O objetivo da SolisCeitas é auxiliar no descobrimento e aprendizado de novas re
 
 ## 1. Projeções Financeiras:
 
-https://docs.google.com/spreadsheets/d/1yTzLYuUxbny-WU3qevZX-OpzgzLMUnY2/edit?usp=sharing&ouid=113479620827138900343&rtpof=true&sd=true
