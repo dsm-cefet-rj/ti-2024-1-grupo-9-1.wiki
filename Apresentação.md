@@ -8,8 +8,9 @@ Bacharelado em Ciência da Computação
 Rio de Janeiro - RJ
 ***
 
-Trabalho do grupo 9 da turma 2024_1 T.969696 - (GCC1414) GERÊNCIA DE PROJETOS DE TECNOLOGIA DA INFORMAÇÃO
+**Trabalho do grupo 9 da turma 2024_1 T.969696 - (GCC1414) GERÊNCIA DE PROJETOS DE TECNOLOGIA DA INFORMAÇÃO**
 
+**Gerenciamento do projeto SOLISCEITAS**
 
 Bruno Chaves de Oliveira
 
