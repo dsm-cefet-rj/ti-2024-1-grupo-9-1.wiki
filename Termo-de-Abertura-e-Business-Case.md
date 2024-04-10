@@ -15,3 +15,5 @@ Para calcular os salários dos desenvolvedores e dos gerentes de projeto, foi ut
 
 
 Além disso, para cálculo de impostos utilizou-se a alíquota de 4% para comércios em geral, descrita no anexo I do Simples Nacional. 
+
+
