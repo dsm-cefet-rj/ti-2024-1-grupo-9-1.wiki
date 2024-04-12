@@ -99,7 +99,7 @@ De acordo com o [site Guia das Carreiras](https://www.guiadacarreira.com.br/blog
 
 Além disso, para cálculo de impostos utilizou-se a alíquota de 4% para comércios em geral, descrita no anexo I do Simples Nacional. 
 
-### Investimento Inicial:
+* ### Investimento Inicial:
 
 | Investimento Inicial | Valor |
 |---------|---------|
@@ -111,18 +111,19 @@ Além disso, para cálculo de impostos utilizou-se a alíquota de 4% para comér
 |     Total     | R$ 3.020,00 |
 
 
-### Gastos Fixos:
-Os gastos fixos são aqueles que não possuem uma relação direta com as vendas ou produção. Ou seja, independente do volume de vendas que a empresa obteve durante o mês, esses gastos precisam ser pagos. Para a SolisCeitas, as principais despesas estão abaixo: 
+* ### Gastos Fixos:
 
- 
-| Período | 1 | | 2 | | 3 | | 4 | | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 |
-|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|
-| Domínio do site ( ao ano) |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  100   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |
-| Ferramentas e licenças de desenvolvimento de software (ao ano) |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |
-| Despesas de Marketing |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |
-| Salario Desenvolvedores |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |
-| Hospedagem site |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |
-| Impostos |   R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |
-| Salário gerentes projeto |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |
-| Manutenção site (ao ano) |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |
-| Software de Gestão Financeira |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |  R$  -   |
+| Período | 1   | 2   | 3   | 4   | 5     | 6     | 7     | 8     | 9     | 10    | 11    | 12    | 13    | 14    | 15    | 16    | 17    | 18    | 19    | 20    | 21    | 22    | 23    | 24    |
+|---------|-----|-----|-----|-----|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|
+| Domínio do site (ao ano)                 | -   | -   | -   | -   | -     | -     | -     | -     | -     | -     | -     | -   | R$100    | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     |
+| Ferramentas e licenças de desenvolvimento de software (ao ano) | -   | -   | -   | -   | -     | -     | -     | -     | -     | -     | -     | -     | R$300    | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     |
+| Despesas de Marketing                    | -   | -   | -   | -   | R$3,000 | R$3,000 | R$3,000 | R$3,000 | R$3,000 | R$3,000 | R$3,000 | R$3,000 | R$3,000 | R$3,000 | R$3,000 | R$3,000 | R$3,000 | R$3,000 | R$3,000 | R$3,000 | R$3,000 | R$3,000 | R$3,000 | R$3,000 |
+| Salario Desenvolvedores                  | R$1,600 | R$1,600 | R$1,600 | R$1,600 | R$1,600 | R$1,600 | R$1,600 | R$1,600 | R$1,600 | R$1,600 | R$1,600 | R$1,600 | R$1,600 | R$1,600 | R$1,600 | R$1,600 | R$1,600 | R$1,600 | R$1,600 | R$1,600 | R$1,600 | R$1,600 | R$1,600 | R$1,600 |
+| Hospedagem site                          | -   | -   | -   | -   | R$80    | R$80    | R$80    | R$80    | R$80    | R$80    | R$80    | R$80    | R$80    | R$80    | R$80    | R$80    | R$80    | R$80    | R$80    | R$80    | R$80    | R$80    | R$80    | R$80    |
+| Impostos                                | -   | -   | -   | -   | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     |
+| Salário gerentes projeto                 | R$800 | R$800 | R$800 | R$800 | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     |
+| Manutenção site (ao ano)                | -   | -   | -   | -   | -     | -     | -     | -     | -     | -     | -     | -     | R$2,000   | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     | -     |
+| Software de Gestão Financeira           | R$220 | R$220 | R$220 | R$220 | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   |
+
+
+
