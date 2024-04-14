@@ -1,1 +1,1 @@
-### A planilha financeira completa do projeto SolisCeitas utilizada como base para as informações descritas aqui está disponível neste link: https://docs.google.com/spreadsheets/d/1yTzLYuUxbny-WU3qevZX-OpzgzLMUnY2/edit#gid=1674759405
+A planilha financeira completa do projeto SolisCeitas utilizada como base para as informações descritas aqui está disponível neste link: https://docs.google.com/spreadsheets/d/1yTzLYuUxbny-WU3qevZX-OpzgzLMUnY2/edit#gid=1674759405
