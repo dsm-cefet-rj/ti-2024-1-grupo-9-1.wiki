@@ -86,8 +86,6 @@ No entanto, no cenário provável a Taxa Interna de Retorno diminui para 20% e o
 
 Já no cenário pessimista, o projeto não é viável quando considerado o VPL negativo e uma Taxa Interna de Retorno de 11%, 10% menor que a Taxa Mínima de Atratividade. O payback é de 16 meses e a empresa só apresenta receita financeira positiva no 11º mês, o que torna inviável o investimento.
 
-O Índice de Benefício/Custo (IBC) ficou em 5,05%.
-
 Com isso, fica claro que para que a SolisCeitas se torne um projeto viável, é preciso investir principalmente na divulgação dos nossos diferenciais e benefícios diretos para atrair mais clientes e aumentar o número de vendas realizadas na plataforma, pois é a porcentagem em cima delas é a principal fonte de receita.
 
 ### Taxas e dados utilizados:
@@ -128,6 +126,12 @@ Além disso, para cálculo de impostos utilizou-se a alíquota de 4% para comér
 
 * ### Fluxo de Caixa:
 
+Foram projetados 3 cenários de fluxo de caixa, considerando um período de 2 anos, para o início das atividades da SolisCeitas. Segue abaixo a projeção dos cenários otimista, provável e pessimista e o detalhamento do fluxo de caixa utilizando o cenário provável:
+
+![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-9-1/assets/62437793/95b209ca-1314-4f0a-ab5c-8a38c8ece793)
+
+
+
 | Período | 0   | 1   | 2   | 3   | 4   | 5     | 6     | 7     | 8     | 9     | 10    | 11    | 12    | 13    | 14    | 15    | 16    | 17    | 18    | 19    | 20    | 21    | 22    | 23    | 24    |
 |---------|-----|-----|-----|-----|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|
 | Total Despesas                | -3.020,00   | R$2.620,00  | R$2.620,00   | R$2.620,00   | R$2.620,00  | R$4.929,22   | R$4.948,70    | R$4.997,40    |  R$5.055,84  |  R$5.094,80     |  R$5.250,64    |  R$5.406,48      |  R$5.581,80   |  R$8.176,60    |  R$5.971,40      |  R$6.166,20     |  R$6.458,40     |  R$6.653,20    |  R$6.945,40     |  R$7.042,80     |  R$7.237,60      |  R$7.529,80      |  R$8.016,80     |  R$8.406,40    |  R$8.796,00     |
@@ -140,3 +144,34 @@ Além disso, para cálculo de impostos utilizou-se a alíquota de 4% para comér
 | VP Receitas                | -   | -   | -   | -   | -   |  R$660,19   |  R$1.100,32    |  R$2.200,63      |  R$3.521,01    | R$4.401,27      |  R$7.922,28    |  R$11.443,29     |  R$15.404,43   |  R$17.899,41   |  R$21.877,05    |  R$25.854,70   |  R$31.821,17     |  R$35.798,81    |  R$41.765,28     |    R$43.754,11   |   R$47.731,75    |   R$53.698,22    |  R$63.642,34     |  R$71.597,63      |   R$79.552,92    |
 
 
+### Índice Benefício-Custo (IBC):
+Para o cálculo do Índice de Benefício-Custo foi considerado o valor presente da receita gerada pelo projeto de R$581.646,79 dividido pelo valor presente da despesa gerada pelo projeto de R$115.130,22 **resultando no IBC de 5,05.**
+
+
+## 2. Benefícios
+
+| Número | Benefício                                                                                            |
+|--------|-----------------------------------------------------------------------------------------------------|
+| 1      | Facilidade de acesso a uma variedade de receitas.                                                     |
+| 2      | Conveniência e praticidade na compra de utensílios de cozinha necessários para as receitas.                        |
+| 3      | Integração e personalização de pedidos, com pagamento seguro, notificação de fornecedores e atualização de status de pedidos, garantindo uma experiência de usuário completa.                                     |
+| 4      | Promoção de hábitos alimentares saudáveis, incentivando o consumo de alimentos preparados em casa através das receitas disponibilizadas através da plataforma.                                                       |
+| 5      | Estimulo à economia local ao conectar os usuários a cozinheiros amadores e fornecedores locais de utensilios de cozinha.                                                           |
+| 6      | Fomento à criatividade culinária, permitindo que os usuários experimentem novas receitas e ingredientes, expandindo seus conhecimentos e habilidades na cozinha.                                |
+| 7      | Parcerias Estratégicas: O projeto pode estabelecer parcerias com fornecedores de ingredientes, chefs renomados ou influenciadores culinários, agregando valor à plataforma e expandindo sua base de usuários.                                |
+
+
+
+## 3. Riscos
+
+| Número | Risco                                                                                                   |
+|--------|---------------------------------------------------------------------------------------------------------|
+| 1      | Possíveis atrasos durante o desenvolvimento devido a fatores inesperados como problemas técnicos, falta de recursos, dificuldades na integração de sistemas ou mudanças e acréscimos de requisitos.                                                         |
+| 2      | Vazamento de Dados: Ataques cibernéticos ou falhas de segurança podem resultar no vazamento de dados dos usuários, comprometendo a confiança na plataforma e afetando negativamente a reputação do projeto.                                           |
+| 3      | Baixa Adoção da Plataforma: Se os usuários não adotarem a plataforma como esperado, o projeto pode enfrentar dificuldades para gerar receita e se tornar financeiramente viável.                                                   |
+| 4      | Concorrência: A concorrência de outras plataformas similares pode afetar a capacidade do projeto de atrair e reter usuários, exigindo estratégias de diferenciação e marketing eficazes.                                                          |
+| 5      | Mudanças de Comportamento do Consumidor: Mudanças nos hábitos de consumo dos usuários, como preferências alimentares ou preferências por métodos de pagamento, podem impactar a demanda pela plataforma e sua capacidade de gerar receita.                                                 |
+| 6      | O projeto pode depender de parcerias com fornecedores de utensílios que realizam as vendas dentro da plataforma, tornando a empresa vulnerável a problemas financeiros.                                 |
+| 7      | Feedback Negativo dos Usuários: Opiniões negativas dos usuários sobre a qualidade das receitas, dos produtos ou da experiência do usuário podem afetar a reputação da plataforma e sua capacidade de atrair novos clientes.                                                 |
+| 8     | Investimentos iniciais podem ser maiores que o previsto.                                                |
+| 9     | Testes inadequados levando a erros de produção.                                                  |
