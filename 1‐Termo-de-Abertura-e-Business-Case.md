@@ -58,6 +58,7 @@ O objetivo da SolisCeitas é auxiliar no descobrimento e aprendizado de novas re
 * A equipe de desenvolvimento e tecnologia realizou testes rigorosos e verificações de segurança.
 * Um relatório final de encerramento do projeto foi elaborado, documentando o progresso, desafios, lições aprendidas e realizações.
 * Passar do prazo 18/06.
+* Equipe de desenvolvimento desistir ou for insuficiente.
 
 ## 7. Risco Geral do Projeto
 
