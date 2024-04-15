@@ -2,7 +2,7 @@
 
 | Etapa | Descrição |
 |-------|-----------|
-| **1. Identificar as Partes Interessadas (Stakeholders)** | - Desenvolvedores da SolisCeitas (Artur Lima Carneiro, Anthony Viegas Heimlich, João Felipe Bezerra Nascimento, Vitor Hugo de Araújo Alves)<br>- Fornecedores de Utensílios<br>- Fornecedores de Receitas<br>- Cozinheiros Caseiros<br>- Equipe Interna |
+| **1. Identificar as Partes Interessadas (Stakeholders)** | - Desenvolvedores da SolisCeitas (Artur Lima Carneiro, Anthony Viegas Heimlich, João Felipe Bezerra Nascimento, Vitor Hugo de Araújo Alves)<br>- Usuários (Fornecedores de Utensílios, Fornecedores de Receitas, Cozinheiros Caseiros)<br>- Equipe Interna (Gestores) |
 | **2. Definir as Necessidades de Comunicação** | - Relatórios de status do projeto para a equipe de desenvolvimento e gestão.<br>- Atualizações regulares sobre o progresso do desenvolvimento para os gestores do projeto.<br>- Comunicados sobre alterações nos requisitos ou no cronograma para a equipe interna.<br>- Discussão sobre o andamento do projeto e definição das etapas futuras.<br>- Dúvidas e Entregas.  |
 | **3. Definir Objetivos de Comunicação** | - Manter todas as partes interessadas informadas sobre o progresso do projeto.<br>- Garantir que os requisitos e expectativas sejam compreendidos e alinhados.<br>- Resolver quaisquer problemas ou preocupações de forma rápida e eficaz. |
 | **4. Definir as Mensagens-Chave** | - Progresso do desenvolvimento da plataforma.<br>- Mudanças nos requisitos ou no cronograma.<br>- Discutir Feedback dos usuários sobre a usabilidade da plataforma. |
