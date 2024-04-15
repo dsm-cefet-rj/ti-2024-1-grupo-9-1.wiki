@@ -21,21 +21,25 @@
 
 # 2. Riscos
 
-| Descrição                                                                                                                                                  | Categoria   | Probabilidade | Severidade | Estratégia                         | Plano de Ação                      |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|---------------|------------|------------------------------------|------------------------------------|
-| Possíveis atrasos durante o desenvolvimento devido a fatores inesperados como problemas técnicos, falta de recursos, dificuldades na integração de sistemas ou mudanças e acréscimos de requisitos. | Técnico     | 4             | 4          | Mitigar                       | Implementar um plano de contingência com recursos extras e prazos flexíveis.                     |
-| Vazamento de Dados: Ataques cibernéticos ou falhas de segurança podem resultar no vazamento de dados dos usuários, comprometendo a confiança na plataforma e afetando negativamente a reputação do projeto.          | Técnico     | 2             | 5          | Prevenir                          | Reforçar medidas de segurança, como criptografia de dados e auditorias de segurança regulares.             |
-| Baixa Adoção da Plataforma: Se os usuários não adotarem a plataforma como esperado, o projeto pode enfrentar dificuldades para gerar receita e se tornar financeiramente viável.          | Comercial     | 4             | 5          | Mitigar                          | Realizar campanhas de marketing direcionadas e oferecer incentivos para os primeiros usuários.                   |
-| Concorrência: A concorrência de outras plataformas similares pode afetar a capacidade do projeto de atrair e reter usuários, exigindo estratégias de diferenciação e marketing eficazes.                                   | Externo     | 2             | 3          | Aceitar                          | Desenvolver estratégias de diferenciação e investir em marketing digital.                        |
-| O projeto pode depender de parcerias com fornecedores de utensílios que realizam as vendas dentro da plataforma, tornando a empresa vulnerável a problemas financeiros.                            | Comercial    | 4             | 4          | Mitigar                          | Diversificar as parcerias e criar contratos e vinculos sólidos para reduzir os riscos financeiros.                  |
-| Feedback Negativo dos Usuários: Opiniões negativas dos usuários sobre a qualidade das receitas, dos produtos ou da experiência do usuário podem afetar a reputação da plataforma e sua capacidade de atrair novos clientes.                                     | Comercial      | 3             | 3          | Aceitar                          | Implementar um sistema robusto de feedback e responder rapidamente às preocupações dos usuários.                |
-| Investimentos iniciais podem ser maiores que o previsto.                                                                      | Gestão      | 2             | 2          | Mitigar                          | Realizar análises financeiras detalhadas e revisões regulares do orçamento do projeto.                         |
-| Testes inadequados levando a erros de produção.                                                                                                 | Gestão     | 2             | 4          | Prevenir                         | Reforçar os processos de teste e implementar revisões de código por pares.                                  |
+## 2.1 Análise qualitativa dos riscos
+
+| Número do Risco | Categoria   | Descrição                                                                                                                                                  | Probabilidade | Severidade | Nível de Controle | Significância | Estratégia | Plano de Ação |
+|-----------------|-------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|------------|-------------------|---------------|------------|----------------|
+| 1               | Técnico     | Possíveis atrasos durante o desenvolvimento devido a fatores inesperados como problemas técnicos, falta de recursos, dificuldades na integração de sistemas ou mudanças e acréscimos de requisitos. | 4             | 4          |  2               |   10            | Mitigar    | Implementar um plano de contingência com recursos extras e prazos flexíveis.                     |
+| 2               | Técnico     | Vazamento de Dados: Ataques cibernéticos ou falhas de segurança podem resultar no vazamento de dados dos usuários, comprometendo a confiança na plataforma e afetando negativamente a reputação do projeto.          | 2             | 5          |  4               | 11              | Prevenir   | Reforçar medidas de segurança, como criptografia de dados e auditorias de segurança regulares.             |
+| 3               | Comercial   | Baixa Adoção da Plataforma: Se os usuários não adotarem a plataforma como esperado, o projeto pode enfrentar dificuldades para gerar receita e se tornar financeiramente viável.          | 4             | 5          |  1               |  10             | Mitigar    | Realizar campanhas de marketing direcionadas e oferecer incentivos para os primeiros usuários.                   |
+| 4               | Externo     | Concorrência: A concorrência de outras plataformas similares pode afetar a capacidade do projeto de atrair e reter usuários, exigindo estratégias de diferenciação e marketing eficazes.                                   | 2             | 3          |  1               | 6              | Aceitar    | Desenvolver estratégias de diferenciação e investir em marketing digital.                        |
+| 5               | Comercial   | O projeto pode depender de parcerias com fornecedores de utensílios que realizam as vendas dentro da plataforma, tornando a empresa vulnerável a problemas financeiros.                            | 4             | 4          | 3                |  11             | Mitigar    | Diversificar as parcerias e criar contratos e vínculos sólidos para reduzir os riscos financeiros.                  |
+| 6               | Comercial   | Feedback Negativo dos Usuários: Opiniões negativas dos usuários sobre a qualidade das receitas, dos produtos ou da experiência do usuário podem afetar a reputação da plataforma e sua capacidade de atrair novos clientes.                                     | 3             | 3          | 2                |  8             | Aceitar    | Implementar um sistema robusto de feedback e responder rapidamente às preocupações dos usuários.                |
+| 7               | Gestão      | Investimentos iniciais podem ser maiores que o previsto.                                                                      | 2             | 2          |   4              |  8             | Mitigar    | Realizar análises financeiras detalhadas e revisões regulares do orçamento do projeto.                         |
+| 8               | Gestão      | Testes inadequados levando a erros de produção.                                                                                                 | 2             | 4          |   5              |  11             | Prevenir   | Reforçar os processos de teste e implementar revisões de código por pares.                                  |
+| 9               | Externo      | Saída de algum desenvolvedo.                                                                                               | 1             | 4          |   1              |  6             | Mitigar   | Redistribuir as tarefas e redefinir prazos para realização das tarefas que o desenvolvedor que saiu estava fazendo.                                  |
+| 10               | Gestão      | Falha de comunicação na equipe.                                                                                                | 4             | 4          |   3              |  11             | Mitigar   | Realizar uma reunião além do plano de comunicação para tirar dúvidas e entender os problemas.                                  |
 
 
 
 
-## 2.1 Definição de Probabilidade e Impacto
+## 2.2 Definição de Probabilidade e Impacto
 
 | Escala | Probabilidade | Tempo | Custo | Qualidade |
 |---|---|---|---|---|
@@ -47,11 +51,17 @@
 | 0 - Nulo | <1% | Sem Medição | Sem Medição | Nenhuma mudança em funcionalidade |
 
 
-
-## 2.2 Análise qualitativa dos riscos
-
-
-
 ## 2.3 Análise quantitativa dos riscos
+
+| Número do Risco | Descrição do Risco | Probabilidade (%) | Atraso Médio (semanas) | Atraso Provável (horas) | Custo Estimado | Margem de Contingência | Custo Total + Margem |
+|-----------------|--------------------|-------------------|-------------------------|-------------------------|----------------|------------------------|----------------------|
+| 1               |                    |                   |                         |                         |                |                        |                      |
+| 2               |                    |                   |                         |                         |                |                        |                      |
+| 3               |                    |                   |                         |                         |                |                        |                      |
+| 4               |                    |                   |                         |                         |                |                        |                      |
+| 5               |                    |                   |                         |                         |                |                        |                      |
+| 6               |                    |                   |                         |                         |                |                        |                      |
+| 7               |                    |                   |                         |                         |                |                        |                      |
+| 8               |                    |                   |                         |                         |                |                        |                      |
 
 
