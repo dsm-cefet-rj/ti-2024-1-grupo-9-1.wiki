@@ -1,3 +1,13 @@
+# Planejamento de Custos
+| Nome | Custo |
+|:---------|:---------|
+| Salário desenvolvedores | R$4000,00|
+| Salário Gestores | R$2000,00 |
+| Reserva de Contigência | R$2000,00 |
+| Reserva de Risco | R$4240,00 |
+| Base dos custos | R$12240,00 |
+
+
 # Plano de Qualidade
 
 ## 1. Objetivo
@@ -16,13 +26,3 @@ Nós pretendemos manter um padrão de qualidade de cada funcionalidade inserida 
 
 * ### Fluxograma:
 ![Plano de qualidade](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-9-1/assets/116853569/dc02e31f-9bd1-4323-881c-6325cb47bbc5)
-
-# Planejamento de Custos
-| Nome | Custo |
-|:---------|:---------|
-| Salário desenvolvedores | R$4000,00|
-| Salário Gestores | R$2000,00 |
-| Reserva de Contigência | R$2000,00 |
-| Reserva de Risco | R$4240,00 |
-| Base dos custos | R$12240,00 |
-
