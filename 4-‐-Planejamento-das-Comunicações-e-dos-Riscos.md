@@ -23,19 +23,28 @@
 
 | Descrição                                                                                                                                                  | Categoria   | Probabilidade | Severidade | Estratégia                         | Plano de Ação                      |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|---------------|------------|------------------------------------|------------------------------------|
-| Possíveis atrasos durante o desenvolvimento devido a fatores inesperados como problemas técnicos, falta de recursos, dificuldades na integração de sistemas ou mudanças e acréscimos de requisitos. | Técnico     | 3             | 4          | Prevenir                       | Implementar um plano de contingência com recursos extras e prazos flexíveis.                     |
-| Vazamento de Dados: Ataques cibernéticos ou falhas de segurança podem resultar no vazamento de dados dos usuários, comprometendo a confiança na plataforma e afetando negativamente a reputação do projeto.          | Externo     | 2             | 5          | Mitigar                          | Reforçar medidas de segurança, como criptografia de dados e auditorias de segurança regulares.             |
-| Baixa Adoção da Plataforma: Se os usuários não adotarem a plataforma como esperado, o projeto pode enfrentar dificuldades para gerar receita e se tornar financeiramente viável.          | Gestão      | 5             | 5          | Mitigar                          | Realizar campanhas de marketing direcionadas e oferecer incentivos para os primeiros usuários.                   |
-| Concorrência: A concorrência de outras plataformas similares pode afetar a capacidade do projeto de atrair e reter usuários, exigindo estratégias de diferenciação e marketing eficazes.                                   | Externo     | 2             | 3          | Mitigar                          | Desenvolver estratégias de diferenciação e investir em marketing digital.                        |
-| O projeto pode depender de parcerias com fornecedores de utensílios que realizam as vendas dentro da plataforma, tornando a empresa vulnerável a problemas financeiros.                            | Externo     | 4             | 4          | Aceitar                          | Diversificar as parcerias e criar contratos sólidos para reduzir os riscos financeiros.                  |
-| Feedback Negativo dos Usuários: Opiniões negativas dos usuários sobre a qualidade das receitas, dos produtos ou da experiência do usuário podem afetar a reputação da plataforma e sua capacidade de atrair novos clientes.                                     | Gestão      | 3             | 5          | Aceitar                          | Implementar um sistema robusto de feedback e responder rapidamente às preocupações dos usuários.                |
+| Possíveis atrasos durante o desenvolvimento devido a fatores inesperados como problemas técnicos, falta de recursos, dificuldades na integração de sistemas ou mudanças e acréscimos de requisitos. | Técnico     | 4             | 4          | Mitigar                       | Implementar um plano de contingência com recursos extras e prazos flexíveis.                     |
+| Vazamento de Dados: Ataques cibernéticos ou falhas de segurança podem resultar no vazamento de dados dos usuários, comprometendo a confiança na plataforma e afetando negativamente a reputação do projeto.          | Técnico     | 2             | 5          | Prevenir                          | Reforçar medidas de segurança, como criptografia de dados e auditorias de segurança regulares.             |
+| Baixa Adoção da Plataforma: Se os usuários não adotarem a plataforma como esperado, o projeto pode enfrentar dificuldades para gerar receita e se tornar financeiramente viável.          | Comercial     | 4             | 5          | Mitigar                          | Realizar campanhas de marketing direcionadas e oferecer incentivos para os primeiros usuários.                   |
+| Concorrência: A concorrência de outras plataformas similares pode afetar a capacidade do projeto de atrair e reter usuários, exigindo estratégias de diferenciação e marketing eficazes.                                   | Externo     | 2             | 3          | Aceitar                          | Desenvolver estratégias de diferenciação e investir em marketing digital.                        |
+| O projeto pode depender de parcerias com fornecedores de utensílios que realizam as vendas dentro da plataforma, tornando a empresa vulnerável a problemas financeiros.                            | Comercial    | 4             | 4          | Mitigar                          | Diversificar as parcerias e criar contratos e vinculos sólidos para reduzir os riscos financeiros.                  |
+| Feedback Negativo dos Usuários: Opiniões negativas dos usuários sobre a qualidade das receitas, dos produtos ou da experiência do usuário podem afetar a reputação da plataforma e sua capacidade de atrair novos clientes.                                     | Comercial      | 3             | 3          | Aceitar                          | Implementar um sistema robusto de feedback e responder rapidamente às preocupações dos usuários.                |
 | Investimentos iniciais podem ser maiores que o previsto.                                                                      | Gestão      | 2             | 2          | Mitigar                          | Realizar análises financeiras detalhadas e revisões regulares do orçamento do projeto.                         |
-| Testes inadequados levando a erros de produção.                                                                                                 | Técnico     | 5             | 3          | Prevenir                         | Reforçar os processos de teste e implementar revisões de código por pares.                                  |
+| Testes inadequados levando a erros de produção.                                                                                                 | Gestão     | 2             | 4          | Prevenir                         | Reforçar os processos de teste e implementar revisões de código por pares.                                  |
 
 
 
 
 ## 2.1 Definição de Probabilidade e Impacto
+
+| Escala | Probabilidade | Tempo | Custo | Qualidade |
+|---|---|---|---|---|
+| 5 - Muito Alto | >70% | >6 meses | R$1001 - R$2000 | Impacto muito significativo sobre a funcionalidade geral |
+| 4 - Alto | 51-70% | 3-6 meses | R$701 - R$1000 | Impacto significativo sobre a funcionalidade geral |
+| 3 - Médio | 31-50% | 1-3 meses | R$401 - R$700 | Alguns impactos em áreas funcionais essenciais |
+| 2 - Baixo | 11-30% | 1-4 semanas | R$201 - R$400 | Impactos secundários sobre a funcionalidade geral |
+| 1 - Muito Baixo | 1-10% | 1 semana | <R$ 200 | Impacto secundário sobre áreas secundárias |
+| 0 - Nulo | <1% | Sem Medição | Sem Medição | Nenhuma mudança em funcionalidade |
 
 
 
