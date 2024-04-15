@@ -33,8 +33,8 @@
 | 6               | Comercial   | Feedback Negativo dos Usuários: Opiniões negativas dos usuários sobre a qualidade das receitas, dos produtos ou da experiência do usuário podem afetar a reputação da plataforma e sua capacidade de atrair novos clientes.                                     | 3             | 3          | 2                |  8             | Aceitar    | Implementar um sistema robusto de feedback e responder rapidamente às preocupações dos usuários.                |
 | 7               | Gestão      | Investimentos iniciais podem ser maiores que o previsto.                                                                      | 2             | 2          |   4              |  8             | Mitigar    | Realizar análises financeiras detalhadas e revisões regulares do orçamento do projeto.                         |
 | 8               | Gestão      | Testes inadequados levando a erros de produção.                                                                                                 | 2             | 4          |   5              |  11             | Prevenir   | Reforçar os processos de teste e implementar revisões de código por pares.                                  |
-| 9               | Externo      | Saída de algum desenvolvedo.                                                                                               | 1             | 4          |   1              |  6             | Mitigar   | Redistribuir as tarefas e redefinir prazos para realização das tarefas que o desenvolvedor que saiu estava fazendo.                                  |
-| 10               | Gestão      | Falha de comunicação na equipe.                                                                                                | 4             | 4          |   3              |  11             | Mitigar   | Realizar uma reunião além do plano de comunicação para tirar dúvidas e entender os problemas.                                  |
+| 9               | Externo      | Saída de algum desenvolvedor.                                                                                               | 1             | 4          |   1              |  6             | Mitigar   | Redistribuir as tarefas e redefinir prazos para realização das tarefas que o desenvolvedor que saiu estava fazendo.                                  |
+| 10               | Gestão      | Falha de comunicação na equipe.                                                                                                | 3             | 4          |   3              |  10             | Mitigar   | Realizar uma reunião além do plano de comunicação para tirar dúvidas e entender os problemas.                                  |
 
 
 
@@ -43,11 +43,11 @@
 
 | Escala | Probabilidade | Tempo | Custo | Qualidade |
 |---|---|---|---|---|
-| 5 - Muito Alto | >70% | >6 meses | R$1001 - R$2000 | Impacto muito significativo sobre a funcionalidade geral |
-| 4 - Alto | 51-70% | 3-6 meses | R$701 - R$1000 | Impacto significativo sobre a funcionalidade geral |
-| 3 - Médio | 31-50% | 1-3 meses | R$401 - R$700 | Alguns impactos em áreas funcionais essenciais |
-| 2 - Baixo | 11-30% | 1-4 semanas | R$201 - R$400 | Impactos secundários sobre a funcionalidade geral |
-| 1 - Muito Baixo | 1-10% | 1 semana | <R$ 200 | Impacto secundário sobre áreas secundárias |
+| 5 - Muito Alto | >70% | >6 semanas | R$1001 - R$2000 | Impacto muito significativo sobre a funcionalidade geral |
+| 4 - Alto | 51-70% | 4-5 semanas | R$601 - R$1000 | Impacto significativo sobre a funcionalidade geral |
+| 3 - Médio | 31-50% | 2-4 semanas | R$401 - R$600 | Alguns impactos em áreas funcionais essenciais |
+| 2 - Baixo | 11-30% | 1-2 semanas | R$201 - R$400 | Impactos secundários sobre a funcionalidade geral |
+| 1 - Muito Baixo | 1-10% | <1 semana | <R$ 200 | Impacto secundário sobre áreas secundárias |
 | 0 - Nulo | <1% | Sem Medição | Sem Medição | Nenhuma mudança em funcionalidade |
 
 
@@ -55,13 +55,17 @@
 
 | Número do Risco | Descrição do Risco | Probabilidade (%) | Atraso Médio (semanas) | Atraso Provável (horas) | Custo Estimado | Margem de Contingência | Custo Total + Margem |
 |-----------------|--------------------|-------------------|-------------------------|-------------------------|----------------|------------------------|----------------------|
-| 1               |                    |                   |                         |                         |                |                        |                      |
-| 2               |                    |                   |                         |                         |                |                        |                      |
-| 3               |                    |                   |                         |                         |                |                        |                      |
-| 4               |                    |                   |                         |                         |                |                        |                      |
-| 5               |                    |                   |                         |                         |                |                        |                      |
-| 6               |                    |                   |                         |                         |                |                        |                      |
-| 7               |                    |                   |                         |                         |                |                        |                      |
-| 8               |                    |                   |                         |                         |                |                        |                      |
+| 1               |  Atrasos no Desenvolvimento                  | 55%                  | 3                        | 40                        | R$650               |  R$357,50                      |  R$1.007,50                    |
+| 2               |  Vazamento de Dados                  |  20%                 | 1                        | 16                        | R$250               |  R$50                      | R$300                     |
+| 3               | Baixa Adoção da Plataforma                   | 60%                  |  3                       |  35                       |  R$700              | R$420                       | R$1.120                     |
+| 4               | Concorrência                   | 25%                  |  1                       | 12                        | R$400               | R$100                        | R$500                     |
+| 5               | Dependência de Fornecedores                   | 52%                  | 4                        | 50                        | R$800               | R$416                       | R$1.216                     |
+| 6               |  Feedback Negativo dos Usuários                  |  35%                 | 3                        | 45                        | R$450               | R$157,50                       | R$607,50                     |
+| 7               | Investimentos Iniciais Inesperados                   | 15%                  |  1                       |  10                       |  R$220              | R$33                       | R$253                     |
+| 8               | Testes Inadequados                   | 12%                  | 1                        | 8                        | R$220               | R$26,40                        | R$246,40                     |
+| 9               | Saída de algum desenvolvedor                   |  5%                 |  1                       |  8                       | R$100               | R$5                       |  R$105                    |
+| 10               | Falha de comunicação na equipe                   | 40%                 | 2                        | 20                       |R$450                | R$180                      | R$630                     |
+
+
 
 
