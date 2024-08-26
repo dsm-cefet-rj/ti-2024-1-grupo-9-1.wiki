@@ -36,18 +36,19 @@ O objetivo da SolisCeitas é auxiliar no descobrimento e aprendizado de novas re
 * Os testes de usabilidade e funcionalidade foram concluídos com sucesso.
 * O aplicativo e a plataforma estão funcionando sem erros críticos e garantindo uma experiência de usuário suave.
 * Todas as funcionalidades dos perfis previamente levantados foram implementadas e validadas.
+* O projeto foi implementado dentro dos limites de prazo e orçamento estipulados.
 
 ### **Critérios de Término**
 
 * A plataforma estará lançada e operacional, disponível para os clientes fazerem pedidos e postagens.
 * A equipe de desenvolvimento e tecnologia realizou testes rigorosos e verificações de segurança.
 * Um relatório final de encerramento do projeto foi elaborado, documentando o progresso, desafios, lições aprendidas e realizações.
-* Passar do prazo 18/06.
+* Passar do prazo 10/09.
 * Equipe de desenvolvimento desistir ou for insuficiente.
 
 ## 6. Risco Geral do Projeto
 
-* O projeto pode ser atrasado por fatores inesperados.
+* Risco de atraso no desenvolvimento devido a imprevistos ou dificuldades durante o processo de implementação.
 * Novas funcionalidades e requisitos elaborados no meio de seu desenvolvimento pode levar o mesmo ao atraso.
 * Ataques e erros no sistema podem provocar vazamento de dados dos clientes.
 * Testes inadequados podem resultar em erros de produção que afetam os clientes.
@@ -60,9 +61,7 @@ O objetivo da SolisCeitas é auxiliar no descobrimento e aprendizado de novas re
 * Servidores, sistemas de segurança cibernética e redes que suportam a operação online do negócio.
 * O investimento inicial, capital de giro e fluxo de caixa são recursos financeiros críticos para financiar a operação, marketing e expansão do negócio.
 
-# Business Case:
-
-## 1. Projeções Financeiras:
+# 8. Projeções Financeiras:
 ![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-9-1/assets/62437793/a6801556-5cd5-43a1-9add-1ee5270e7abf)
 
 
