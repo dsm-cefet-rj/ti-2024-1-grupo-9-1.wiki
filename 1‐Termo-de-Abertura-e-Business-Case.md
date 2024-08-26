@@ -65,7 +65,7 @@ O objetivo da SolisCeitas é auxiliar no descobrimento e aprendizado de novas re
 * A planilha financeira completa do projeto SolisCeitas utilizada como base para as informações descritas aqui: 
 https://docs.google.com/spreadsheets/d/1yTzLYuUxbny-WU3qevZX-OpzgzLMUnY2/edit#gid=1674759405
 
-### Análise de Cenários
+* ### Análise de Cenários
 
 ![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-9-1/assets/62437793/a6801556-5cd5-43a1-9add-1ee5270e7abf)
 
@@ -77,7 +77,7 @@ Já no cenário pessimista, o projeto não é viável quando considerado o VPL n
 
 Com isso, fica claro que para que a SolisCeitas se torne um projeto viável, é preciso investir principalmente na divulgação dos nossos diferenciais e benefícios diretos para atrair mais clientes e aumentar o número de vendas realizadas na plataforma, pois é a porcentagem em cima delas é a principal fonte de receita.
 
-### Taxas e dados utilizados
+* ### Taxas e dados utilizados
 Para o cálculo da perda de clientes em um mês, foi utilizada um churn rate de 5%, média apontada pela [pesquisa feita pela Brazil SaaS Landscape](https://agilize.com.br/blog/gestao-financeira/taxa-de-churn/#:~:text=No%20entanto%2C%20existe%20um%20valor,%25%20e%205%25%20por%20m%C3%AAs.), que entrevistou representantes de diversas startups e segundo o estudo, a média de churn dessas empresas variou entre 4% e 5% por mês.
 
 Para calcular os salários dos desenvolvedores e dos gerentes de projeto, foi utilizado o custo homem-hora de R$12,50 , média de homem-hora de um estágio de TI de 30 horas semanais. Cada desenvolvedor e gestor irá disponibilizar 8 horas semanais para trabalhar no projeto. São 4 desenvolvedores (total R$1600 por mês) e 2 gerentes de projeto (total R$800 por mês).
@@ -86,7 +86,7 @@ De acordo com o [site Guia das Carreiras](https://www.guiadacarreira.com.br/blog
 
 Além disso, para cálculo de impostos utilizou-se a alíquota de 4% para comércios em geral, descrita no anexo I do Simples Nacional. 
 
-### Investimento Inicial
+* ### Investimento Inicial
 
 | Investimento Inicial | Valor |
 |---------|---------|
@@ -98,7 +98,7 @@ Além disso, para cálculo de impostos utilizou-se a alíquota de 4% para comér
 |     Total     | R$ 3.020,00 |
 
 
-### Gastos Fixos
+* ### Gastos Fixos
 
 | Período | 1   | 2   | 3   | 4   | 5     | 6     | 7     | 8     | 9     | 10    | 11    | 12    | 13    | 14    | 15    | 16    | 17    | 18    | 19    | 20    | 21    | 22    | 23    | 24    |
 |---------|-----|-----|-----|-----|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|
@@ -113,7 +113,7 @@ Além disso, para cálculo de impostos utilizou-se a alíquota de 4% para comér
 | Software de Gestão Financeira           | R$220 | R$220 | R$220 | R$220 | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   | R$220   |
 
 
-### Fluxo de Caixa
+* ### Fluxo de Caixa
 
 Foram projetados 3 cenários de fluxo de caixa, considerando um período de 2 anos, para o início das atividades da SolisCeitas. Segue abaixo a projeção dos cenários otimista, provável e pessimista e o detalhamento do fluxo de caixa utilizando o cenário provável:
 
