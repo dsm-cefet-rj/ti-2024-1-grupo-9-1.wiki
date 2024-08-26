@@ -54,7 +54,7 @@ O objetivo da SolisCeitas é auxiliar no descobrimento e aprendizado de novas re
 * Testes inadequados podem resultar em erros de produção que afetam os clientes.
 * Os investimentos iniciais podem ser maiores do que o previsto, afetando o retorno do investimento.
 
-## 7. Recursos Disponíveis
+# 7. Recursos Disponíveis
 
 * Desenvolvedores, designers e especialistas em tecnologia são essenciais para a implementação dessa plataforma e a sua manutenção.
 * Gateways de pagamento seguros e eficientes são necessários para processar transações financeiras online.
