@@ -1,5 +1,5 @@
 # Status Report
-![image](https://github.com/user-attachments/assets/84e18912-54ed-4f2a-bb9c-8932229c8873)
+![image](https://github.com/user-attachments/assets/e679a236-490f-45a7-ba3d-85989929212c)
 
 # Controle Comunicação
 ![image](https://github.com/user-attachments/assets/d3e13a74-0e32-4686-956a-17ade943ae8d)
