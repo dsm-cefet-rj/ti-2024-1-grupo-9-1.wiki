@@ -54,14 +54,14 @@ O objetivo da SolisCeitas é auxiliar no descobrimento e aprendizado de novas re
 * Testes inadequados podem resultar em erros de produção que afetam os clientes.
 * Os investimentos iniciais podem ser maiores do que o previsto, afetando o retorno do investimento.
 
-# 7. Recursos Disponíveis
+## 7. Recursos Disponíveis
 
 * Desenvolvedores, designers e especialistas em tecnologia são essenciais para a implementação dessa plataforma e a sua manutenção.
 * Gateways de pagamento seguros e eficientes são necessários para processar transações financeiras online.
 * Servidores, sistemas de segurança cibernética e redes que suportam a operação online do negócio.
 * O investimento inicial, capital de giro e fluxo de caixa são recursos financeiros críticos para financiar a operação, marketing e expansão do negócio.
 
-# 8. Projeções Financeiras:
+## 8. Projeções Financeiras:
 ### A planilha financeira completa do projeto SolisCeitas utilizada como base para as informações descritas aqui: 
 https://docs.google.com/spreadsheets/d/1yTzLYuUxbny-WU3qevZX-OpzgzLMUnY2/edit#gid=1674759405
 
