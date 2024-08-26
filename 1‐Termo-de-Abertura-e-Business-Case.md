@@ -1,48 +1,33 @@
 # Termo de Abertura
 ## 1. Disposição Geral
 
-Este documento especifica o projeto SolisCeitas, que é implementado por seus desenvolvedores (Artur Lima Carneiro, Anthony Viegas Heimlich, João Felipe Bezerra Nascimento, Vitor Hugo de Araújo Alves).
+Este documento especifica o projeto SolisCeitas, que é implementado por seus desenvolvedores: Artur Lima Carneiro, Anthony Viegas Heimlich, João Felipe Bezerra Nascimento e Vitor Hugo de Araújo Alves.
 
-A Carta do Projeto documenta informações importantes e superficiais do projeto, e formula os requisitos práticos do mesmo.
+O Termo de Abertura do Projeto é emitido e assinado pelo Iniciador ou Patrocinador do projeto e legitima formalmente a existência do projeto. Ele fornece ao gerente de projeto a autoridade para usar os ativos organizacionais nas operações do projeto.
 
-A Carta do Projeto é emitida e assinada pelo Iniciador ou Patrocinador do projeto e legítima formalmente a existência do projeto. Ele fornece ao gerente de projeto a autoridade para usar os ativos organizacionais nas operações do projeto.
+O Termo de Abertura do Projeto aprovado inicia formalmente o projeto.
 
-O Project Charter aprovado inicia formalmente o projeto.
-
-Se o projeto consistir em várias fases, a Carta pode ser atualizada para verificar ou melhorar as decisões tomadas durante a iteração anterior do desenvolvimento da Carta do Projeto. Nesse caso, a Carta é emitida e assinada conforme alterada.
+Se o projeto consistir em várias fases, o Termo de Abertura do Projeto pode ser atualizado para verificar ou melhorar as decisões tomadas durante a iteração anterior do desenvolvimento do Termo de Abertura do Projeto. Nesse caso, o Termo de Abertura do Projeto é reemitido e assinado conforme alterado.
 
 ## 2. Escopo Macro do Projeto
 
-O escopo macro do projeto "SolisCeitas" engloba o desenvolvimento de uma plataforma online de entrega de utensílios de cozinha e visualização de receitas, visando diminuir a distância entre as pessoas e suas receitas favoritas. Isso abrange a criação de um espaço virtual para os usuários compartilharem suas receitas favoritas, um sistema de ofertas de instrumentos que facilitam a vida na cozinha, um processo interativo de seleção e personalização de pedidos, integração de pagamento seguro, notificação de fornecedores e atualização de status de pedidos, cadastro e gerenciamento de dados de clientes, além de administração da plataforma. Este escopo visa atender a demanda de maneira inovadora, enquanto a geração de valor ocorre por meio de uma porcentagem nas transações efetuadas na plataforma, além de espaço para anunciantes.
+O projeto "SolisCeitas" engloba o desenvolvimento de uma plataforma online de entrega de utensílios de cozinha e visualização de receitas, visando diminuir a distância entre as pessoas e suas receitas favoritas. Isso abrange a criação de um espaço virtual para os usuários compartilharem suas receitas favoritas, um sistema de ofertas de instrumentos que facilitam a vida na cozinha, um processo interativo de seleção e personalização de pedidos, integração de pagamento seguro, notificação de fornecedores e atualização de status de pedidos, cadastro e gerenciamento de dados de clientes, além de administração da plataforma. Este escopo visa atender a demanda de maneira inovadora, enquanto a geração de valor ocorre por meio de uma porcentagem nas transações efetuadas na plataforma, além de espaço para anunciantes.
 
 ## 3. Principais Stakeholders
 
-* Desenvolvedores da SolisCeitas.
-* Fornecedores de Utensílios.
-* Fornecedores de Receitas.
-* Cozinheiros Caseiros.
-* Equipe Interna.
+| **Stakeholder**                         | **Descrição**                                                                 |
+|-----------------------------------------|-------------------------------------------------------------------------------|
+| **Fundadores e Equipe de Desenvolvimento** | Responsáveis pela criação, desenvolvimento e lançamento do software.          |
+| **Usuários Finais**                     | Indivíduos que utilizarão a plataforma para descobrir receitas e comprar utensílios. |
+| **Parceiros Comerciais**                | Fornecedores de utensílios de cozinha e ingredientes integrados à plataforma.  |
+| **Equipe de Marketing e Vendas**        | Promove a plataforma, atrai usuários e estabelece parcerias comerciais.        |
+
 
 ## 4. Business Case Simplificado
 
-O objetivo da SolisCeitas é auxiliar no descobrimento e aprendizado de novas receitas, além da compra de utensílios necessários para a cozinha. Sabendo que esse nicho é uma tendência e vem crescendo com a mudança de hábitos alimentares, sobretudo após a pandemia de COVID-19, o sistema de receitas SolisCeitas tem como objetivo facilitar a conexão entre o indivíduo em sua casa, as suas receitas favoritas e os meios para cozinhar tais receitas. Nos próximos 4 meses, a SolisCeitas prevê começar as atividades com todo o software desempenhando os objetivos do negócio com excelência. Para isso, visa desenvolver a plataforma com todos os requisitos levantados devidamente implementados e validados.
+O objetivo da SolisCeitas é auxiliar no descobrimento e aprendizado de novas receitas, além de facilitar a compra de utensílios necessários para a cozinha. Com o aumento do interesse por culinária e a mudança de hábitos alimentares, especialmente após a pandemia de COVID-19, o sistema de receitas SolisCeitas busca conectar o usuário, em sua casa, com suas receitas favoritas e os meios para cozinhar essas receitas. A SolisCeitas planeja iniciar suas atividades com um software totalmente funcional, capaz de cumprir os objetivos do negócio com excelência, desenvolvendo a plataforma com todos os requisitos identificados devidamente implementados e validados.
 
-## 5. Cronograma de marcos resumidos
-| N° | Marco | Parte Responsavel | Data |
-|:---------|:---------|:---------|:---------|
-| 1 | Iniciação | Equipe de Gestão | 27/02 |
-| 2 | Prototipagem | Equipe de Desenvolvimento | 05/03 |
-| 3 | Termo de Abertura do Projeto e Business Case Simplificado | Equipe de Gestão | 11/03 |
-| 4 | Refinamento da prototipagem | Equipe de Desenvolvimento | 12/03 |
-| 5 | Planejamento | Equipe de Gestão | 18/03 |
-| 6 | Entrega do Frontend | Equipe de Desenvolvimento | 23/04 |
-| 7 | Execução Monitoramento/Controle | Equipe de Gestão | 29/04 |
-| 8 | Implementação do Bando de Dados | Equipe de Desenvolvimento | 30/04 |
-| 9 | Encerramento | Equipe de Gestão | 27/05 |
-| 10 | Documentação de API Rest e Teste de Sistema Automatizados | Equipe de Desenvolvimento | 04/06 |
-| 11 | Entrega Backend | Equipe de Desenvolvimento | 18/06 |
-
-## 6. Critérios de Aceitação e Término do Projeto
+## 5. Critérios de Aceitação e Término do Projeto
 
 ### **Critérios de Aceitação**
 
@@ -60,7 +45,7 @@ O objetivo da SolisCeitas é auxiliar no descobrimento e aprendizado de novas re
 * Passar do prazo 18/06.
 * Equipe de desenvolvimento desistir ou for insuficiente.
 
-## 7. Risco Geral do Projeto
+## 6. Risco Geral do Projeto
 
 * O projeto pode ser atrasado por fatores inesperados.
 * Novas funcionalidades e requisitos elaborados no meio de seu desenvolvimento pode levar o mesmo ao atraso.
@@ -68,7 +53,7 @@ O objetivo da SolisCeitas é auxiliar no descobrimento e aprendizado de novas re
 * Testes inadequados podem resultar em erros de produção que afetam os clientes.
 * Os investimentos iniciais podem ser maiores do que o previsto, afetando o retorno do investimento.
 
-## 8. Recursos Disponíveis
+## 7. Recursos Disponíveis
 
 * Desenvolvedores, designers e especialistas em tecnologia são essenciais para a implementação dessa plataforma e a sua manutenção.
 * Gateways de pagamento seguros e eficientes são necessários para processar transações financeiras online.
