@@ -9,6 +9,7 @@ SolisCeitas – Auxiliar no descobrimento e aprendizado de novas receitas, além
 * Artur Lima Carneiro
 * Anthony Viegas Heimlich
 * João Felipe Bezerra Nascimento
+* Vitor Hugo de Araújo Alves
 
 ## Gerentes do projeto
 
