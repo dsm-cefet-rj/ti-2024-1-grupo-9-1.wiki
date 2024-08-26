@@ -62,7 +62,7 @@ O objetivo da SolisCeitas é auxiliar no descobrimento e aprendizado de novas re
 * O investimento inicial, capital de giro e fluxo de caixa são recursos financeiros críticos para financiar a operação, marketing e expansão do negócio.
 
 ## 8. Projeções Financeiras:
-### A planilha financeira completa do projeto SolisCeitas utilizada como base para as informações descritas aqui: 
+* A planilha financeira completa do projeto SolisCeitas utilizada como base para as informações descritas aqui: 
 https://docs.google.com/spreadsheets/d/1yTzLYuUxbny-WU3qevZX-OpzgzLMUnY2/edit#gid=1674759405
 
 ![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-9-1/assets/62437793/a6801556-5cd5-43a1-9add-1ee5270e7abf)
