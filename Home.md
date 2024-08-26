@@ -1,20 +1,17 @@
+![solislogo](https://github.com/user-attachments/assets/5b22a7b6-8576-41a5-8540-e6f6bae2c3f7)
 
-![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-9-1/assets/62437793/3a355682-71e8-4056-8bfe-e8bfb826b817)
+## Descrição do projeto
 
-Centro Federal de Educação Tecnológica Celso Suckow da Fonseca
+SolisCeitas – Auxiliar no descobrimento e aprendizado de novas receitas, além da compra de utensílios necessários para a cozinha.
 
-Bacharelado em Ciência da Computação
+## Desenvolvedores 
 
-Rio de Janeiro - RJ
-***
+* Artur Lima Carneiro
+* Anthony Viegas Heimlich
+* João Felipe Bezerra Nascimento
 
-**Trabalho do grupo 9 da turma 2024_1 T.969696 - (GCC1414) GERÊNCIA DE PROJETOS DE TECNOLOGIA DA INFORMAÇÃO**
+## Gerentes do projeto
 
-**Gerenciamento do projeto SOLISCEITAS**
+* Bruno Chaves de Oliveira
+* Maria Eduarda Marques de Araujo
 
-Bruno Chaves de Oliveira
-
-Maria Eduarda Marques de Araujo
-
-
-***
