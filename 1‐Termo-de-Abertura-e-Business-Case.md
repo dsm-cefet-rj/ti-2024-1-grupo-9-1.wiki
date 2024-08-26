@@ -62,7 +62,7 @@ O objetivo da SolisCeitas é auxiliar no descobrimento e aprendizado de novas re
 * O investimento inicial, capital de giro e fluxo de caixa são recursos financeiros críticos para financiar a operação, marketing e expansão do negócio.
 
 ## 8. Projeções Financeiras:
-* A planilha financeira completa do projeto SolisCeitas utilizada como base para as informações descritas aqui: 
+A planilha financeira completa do projeto SolisCeitas utilizada como base para as informações descritas aqui: 
 https://docs.google.com/spreadsheets/d/1yTzLYuUxbny-WU3qevZX-OpzgzLMUnY2/edit#gid=1674759405
 
 * ### Análise de Cenários
@@ -133,7 +133,7 @@ Foram projetados 3 cenários de fluxo de caixa, considerando um período de 2 an
 | VP Receitas                | -   | -   | -   | -   | -   |  R$660,19   |  R$1.100,32    |  R$2.200,63      |  R$3.521,01    | R$4.401,27      |  R$7.922,28    |  R$11.443,29     |  R$15.404,43   |  R$17.899,41   |  R$21.877,05    |  R$25.854,70   |  R$31.821,17     |  R$35.798,81    |  R$41.765,28     |    R$43.754,11   |   R$47.731,75    |   R$53.698,22    |  R$63.642,34     |  R$71.597,63      |   R$79.552,92    |
 
 
-### Índice Benefício-Custo (IBC)
+* ### Índice Benefício-Custo (IBC)
 Para o cálculo do Índice de Benefício-Custo foi considerado o valor presente da receita gerada pelo projeto de R$581.646,79 dividido pelo valor presente da despesa gerada pelo projeto de R$115.130,22 **resultando no IBC de 5,05.**
 
 
