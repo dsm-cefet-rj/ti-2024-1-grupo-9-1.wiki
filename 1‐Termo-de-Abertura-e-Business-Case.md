@@ -23,11 +23,7 @@ O projeto "SolisCeitas" engloba o desenvolvimento de uma plataforma online de en
 | **Equipe de Marketing e Vendas**        | Promove a plataforma, atrai usuários e estabelece parcerias comerciais.        |
 
 
-## 4. Business Case Simplificado
-
-O objetivo da SolisCeitas é auxiliar no descobrimento e aprendizado de novas receitas, além de facilitar a compra de utensílios necessários para a cozinha. Com o aumento do interesse por culinária e a mudança de hábitos alimentares, especialmente após a pandemia de COVID-19, o sistema de receitas SolisCeitas busca conectar o usuário, em sua casa, com suas receitas favoritas e os meios para cozinhar essas receitas. A SolisCeitas planeja iniciar suas atividades com um software totalmente funcional, capaz de cumprir os objetivos do negócio com excelência, desenvolvendo a plataforma com todos os requisitos identificados devidamente implementados e validados.
-
-## 5. Critérios de Aceitação e Término do Projeto
+## 4. Critérios de Aceitação e Término do Projeto
 
 ### **Critérios de Aceitação**
 
@@ -46,7 +42,7 @@ O objetivo da SolisCeitas é auxiliar no descobrimento e aprendizado de novas re
 * Passar do prazo 10/09.
 * Equipe de desenvolvimento desistir ou for insuficiente.
 
-## 6. Risco Geral do Projeto
+## 5. Risco Geral do Projeto
 
 * Risco de atraso no desenvolvimento devido a imprevistos ou dificuldades durante o processo de implementação.
 * Novas funcionalidades e requisitos elaborados no meio de seu desenvolvimento pode levar o mesmo ao atraso.
@@ -54,14 +50,18 @@ O objetivo da SolisCeitas é auxiliar no descobrimento e aprendizado de novas re
 * Testes inadequados podem resultar em erros de produção que afetam os clientes.
 * Os investimentos iniciais podem ser maiores do que o previsto, afetando o retorno do investimento.
 
-## 7. Recursos Disponíveis
+## 6. Recursos Disponíveis
 
 * Desenvolvedores, designers e especialistas em tecnologia são essenciais para a implementação dessa plataforma e a sua manutenção.
 * Gateways de pagamento seguros e eficientes são necessários para processar transações financeiras online.
 * Servidores, sistemas de segurança cibernética e redes que suportam a operação online do negócio.
 * O investimento inicial, capital de giro e fluxo de caixa são recursos financeiros críticos para financiar a operação, marketing e expansão do negócio.
 
-## 8. Projeções Financeiras:
+## 7. Business Case Simplificado
+
+O objetivo da SolisCeitas é auxiliar no descobrimento e aprendizado de novas receitas, além de facilitar a compra de utensílios necessários para a cozinha. Com o aumento do interesse por culinária e a mudança de hábitos alimentares, especialmente após a pandemia de COVID-19, o sistema de receitas SolisCeitas busca conectar o usuário, em sua casa, com suas receitas favoritas e os meios para cozinhar essas receitas. A SolisCeitas planeja iniciar suas atividades com um software totalmente funcional, capaz de cumprir os objetivos do negócio com excelência, desenvolvendo a plataforma com todos os requisitos identificados devidamente implementados e validados.
+
+Projeções Financeiras:
 A planilha financeira completa do projeto SolisCeitas utilizada como base para as informações descritas aqui: 
 https://docs.google.com/spreadsheets/d/1yTzLYuUxbny-WU3qevZX-OpzgzLMUnY2/edit#gid=1674759405
 
@@ -137,7 +137,7 @@ Foram projetados 3 cenários de fluxo de caixa, considerando um período de 2 an
 Para o cálculo do Índice de Benefício-Custo foi considerado o valor presente da receita gerada pelo projeto de R$581.646,79 dividido pelo valor presente da despesa gerada pelo projeto de R$115.130,22 **resultando no IBC de 5,05.**
 
 
-## 9. Benefícios
+## 8. Benefícios
 
 | Número | Benefício                                                                                            |
 |--------|-----------------------------------------------------------------------------------------------------|
@@ -151,7 +151,7 @@ Para o cálculo do Índice de Benefício-Custo foi considerado o valor presente 
 
 
 
-## 10. Riscos
+## 9. Riscos
 
 | Número | Risco                                                                                                   |
 |--------|---------------------------------------------------------------------------------------------------------|
