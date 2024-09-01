@@ -36,3 +36,9 @@ Não conseguimos realizar testes junto ao time de desenvolvedores.
 ## Matriz de Engajamento
 ![image](https://github.com/user-attachments/assets/4c65410a-e909-4724-8388-685493ab6008)
 
+****Justificativas para diferença entre o engajamento planejado e desejado:
+
+- O desenvolvedor Anthony Viegas teve a maior contribuição quanto à linhas de implementação em código, porém não esteve à frente na comunicação do projeto aos gestores do projeto.
+- Por outro lado, os desenvolvedores Artur e João Felipe tiveram uma contribuição menor na implementação, como observado pelos insights do repositório. Apesar disso, foram os que forneceram as poucas informações que obtivemos do andamento do projeto.
+- O desenvolvedor Vitor Hugo de Araújo não realizou nenhuma contribuição.
+
