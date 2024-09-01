@@ -25,7 +25,10 @@ Não conseguimos realizar testes junto ao time de desenvolvedores.
 
 ## 4.1. Riscos que ocorreram:
 
-
+| Número do Risco | Descrição | Detalhes                                                                                                                                                  | Estratégia | Plano de Ação | Plano de Ação Funcionou? | Plano de Contingência | Plano de Contingência Funcionou? |
+|-----------------|-----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------|----------------|--------------------------|----------------------|----------------------------------|
+| 7               | Alterações no cronograma   | Devido à greve dos professores no CEFET, o cronograma do projeto foi alterado, resultando em prazos mais longos. Porém o orçamento do projeto não sofreu alterações pois neste período as equipes não realizaram tarefas.                                                                                           | Mitigar    | Revisar e ajustar o cronograma regularmente para acomodar mudanças e garantir que as metas sejam atingidas. | Sim                        |                        |                                  |
+| 9               | Falha na comunicação entre as equipes    | A equipe de gestão tentou diversas vezes solicitar comunicação das partes para informar o andamento do projeto e realização dos entregáveis porém a equipe de desenvolvimento não retornou algumas vezes e demorou para retornar em outras, prejudicando o trabalho da equipe de gestão quanto aos testes de qualidade do projeto e análises de custos e tempo.                                                                                                | Prevenir   | Implementar um plano de comunicação claro e realizar reuniões regulares para alinhar as equipes. | Não                       | Designar um Facilitador de Comunicação (PMO). Nomear uma pessoa responsável por monitorar e garantir que a comunicação entre as equipes seja clara e eficiente. | Média resolução                               |
 
 
 # Partes Interessadas
