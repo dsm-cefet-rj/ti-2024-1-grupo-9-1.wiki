@@ -7,7 +7,7 @@
 # 3. Controle Qualidade
 Não conseguimos realizar testes junto ao time de desenvolvedores.
 
-# 4. Riscos
+# 4. [Riscos](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-9-1/wiki/4%E2%80%90-Planejamento-das-Comunica%C3%A7%C3%B5es-e-dos-Riscos#2-riscos)
 
 | Número do Risco | Categoria   | Descrição                                                                                                                                                  | Probabilidade | Severidade | Nível de Controle | Significância | Estratégia | Plano de Ação |
 |-----------------|-------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|------------|-------------------|---------------|------------|----------------|
@@ -31,4 +31,8 @@ Não conseguimos realizar testes junto ao time de desenvolvedores.
 | 9               | Falha na comunicação entre as equipes    | A equipe de gestão tentou diversas vezes solicitar comunicação das partes para informar o andamento do projeto e realização dos entregáveis porém a equipe de desenvolvimento não retornou algumas vezes e demorou para retornar em outras, prejudicando o trabalho da equipe de gestão quanto aos testes de qualidade do projeto e análises de custos e tempo.                                                                                                | Prevenir   | Implementar um plano de comunicação claro e realizar reuniões regulares para alinhar as equipes. | Não                       | Designar um Facilitador de Comunicação (PMO). Nomear uma pessoa responsável por monitorar e garantir que a comunicação entre as equipes seja clara e eficiente. | Média resolução                               |
 
 
-# Partes Interessadas
+# 5. Partes Interessadas
+
+## 5.1. Matriz de Engajamento
+![image](https://github.com/user-attachments/assets/4c65410a-e909-4724-8388-685493ab6008)
+
