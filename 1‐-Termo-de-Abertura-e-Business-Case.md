@@ -153,14 +153,15 @@ Para o cálculo do Índice de Benefício-Custo foi considerado o valor presente 
 
 ## 9. Riscos
 
-| Número | Risco                                                                                                   |
-|--------|---------------------------------------------------------------------------------------------------------|
-| 1      | Possíveis atrasos durante o desenvolvimento devido a fatores inesperados como problemas técnicos, falta de recursos, dificuldades na integração de sistemas ou mudanças e acréscimos de requisitos.                                                         |
-| 2      | Vazamento de Dados: Ataques cibernéticos ou falhas de segurança podem resultar no vazamento de dados dos usuários, comprometendo a confiança na plataforma e afetando negativamente a reputação do projeto.                                           |
-| 3      | Baixa Adoção da Plataforma: Se os usuários não adotarem a plataforma como esperado, o projeto pode enfrentar dificuldades para gerar receita e se tornar financeiramente viável.                                                   |
-| 4      | Concorrência: A concorrência de outras plataformas similares pode afetar a capacidade do projeto de atrair e reter usuários, exigindo estratégias de diferenciação e marketing eficazes.                                                          |
-| 5      | Mudanças de Comportamento do Consumidor: Mudanças nos hábitos de consumo dos usuários, como preferências alimentares ou preferências por métodos de pagamento, podem impactar a demanda pela plataforma e sua capacidade de gerar receita.                                                 |
-| 6      | O projeto pode depender de parcerias com fornecedores de utensílios que realizam as vendas dentro da plataforma, tornando a empresa vulnerável a problemas financeiros.                                 |
-| 7      | Feedback Negativo dos Usuários: Opiniões negativas dos usuários sobre a qualidade das receitas, dos produtos ou da experiência do usuário podem afetar a reputação da plataforma e sua capacidade de atrair novos clientes.                                                 |
-| 8     | Investimentos iniciais podem ser maiores que o previsto.                                                |
-| 9     | Testes inadequados levando a erros de produção.                                                  |
+| Número do Risco | Descrição                                                                                                                                                  |
+|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 1               | Possíveis atrasos durante o desenvolvimento devido a fatores inesperados como falta de recursos ou dificuldades na integração de sistemas. |
+| 2               | Vazamento de Dados: Ataques cibernéticos ou falhas de segurança podem resultar no vazamento de dados dos usuários, comprometendo a confiança na plataforma e afetando negativamente a reputação do projeto.          |
+| 3               | Investimentos iniciais podem ser maiores que o previsto.                                                                      |
+| 4               | Testes inadequados levando a erros de produção.                                                                                                 |
+| 5               | Falta de conhecimento técnico para desenvolver alguma funcionalidade.                                                                 |
+| 6               | Alterações no escopo do projeto podem gerar desvio do cronograma e aumento nos custos, impactando a entrega final.                                                                                                |
+| 7               | Alterações no cronograma podem causar atrasos nas entregas e aumento nos custos.                                                                                           |
+| 8               | Ultrapassar o limite de orçamento, impactando a viabilidade financeira do projeto.                                                                                            |
+| 9               | Falha na comunicação entre as equipes pode resultar em mal-entendidos, retrabalho e atrasos no projeto.                                                                                                |
+| 10              | Saída de algum desenvolvedor pode interromper o progresso e afetar o cronograma do projeto.                                                                                                |
