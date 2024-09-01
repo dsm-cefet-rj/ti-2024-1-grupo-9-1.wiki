@@ -23,7 +23,7 @@ Não conseguimos realizar testes junto ao time de desenvolvedores.
 | 10              | Externo     | Saída de algum desenvolvedor pode interromper o progresso e afetar o cronograma do projeto.                                                                                                | 2             | 4          | 1                 | 7             | Mitigar    | Redistribuir as tarefas e redefinir prazos para garantir a continuidade do projeto.                          |
 
 
-## 4.1. Riscos que ocorreram:
+## Riscos que ocorreram:
 
 | Número do Risco | Descrição | Detalhes                                                                                                                                                  | Estratégia | Plano de Ação | Plano de Ação Funcionou? | Plano de Contingência | Plano de Contingência Funcionou? |
 |-----------------|-----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------|----------------|--------------------------|----------------------|----------------------------------|
@@ -33,6 +33,6 @@ Não conseguimos realizar testes junto ao time de desenvolvedores.
 
 # 5. Partes Interessadas
 
-## 5.1. Matriz de Engajamento
+## Matriz de Engajamento
 ![image](https://github.com/user-attachments/assets/4c65410a-e909-4724-8388-685493ab6008)
 
