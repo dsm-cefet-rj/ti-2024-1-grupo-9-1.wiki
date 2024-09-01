@@ -153,7 +153,7 @@ Para o cálculo do Índice de Benefício-Custo foi considerado o valor presente 
 
 ## 9. Riscos
 
-| Número do Risco | Descrição                                                                                                                                                  |
+| Número | Risco                                                                                                                                                  |
 |-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 1               | Possíveis atrasos durante o desenvolvimento devido a fatores inesperados como falta de recursos ou dificuldades na integração de sistemas. |
 | 2               | Vazamento de Dados: Ataques cibernéticos ou falhas de segurança podem resultar no vazamento de dados dos usuários, comprometendo a confiança na plataforma e afetando negativamente a reputação do projeto.          |
