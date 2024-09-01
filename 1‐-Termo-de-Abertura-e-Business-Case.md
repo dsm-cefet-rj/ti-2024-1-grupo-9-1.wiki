@@ -45,10 +45,10 @@ O projeto "SolisCeitas" engloba o desenvolvimento de uma plataforma online de en
 ## 5. Risco Geral do Projeto
 
 * Risco de atraso no desenvolvimento devido a imprevistos ou dificuldades durante o processo de implementação.
-* Novas funcionalidades e requisitos elaborados no meio de seu desenvolvimento pode levar o mesmo ao atraso.
-* Ataques e erros no sistema podem provocar vazamento de dados dos clientes.
-* Testes inadequados podem resultar em erros de produção que afetam os clientes.
-* Os investimentos iniciais podem ser maiores do que o previsto, afetando o retorno do investimento.
+* Erros na produção devido a testes inadequados podem impactar a qualidade do projeto.
+* Ajustes no cronograma podem causar atrasos e aumento de custos.
+* Mudanças no escopo podem desviar o cronograma e aumentar os custos, impactando a entrega final.
+* Os custos iniciais podem superar as estimativas, afetando a viabilidade financeira do projeto.
 
 ## 6. Recursos Disponíveis
 
